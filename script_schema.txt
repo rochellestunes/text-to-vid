@@ -1,0 +1,14 @@
+{
+    "topic":string,
+    "subtopic":string,
+    "learning_objectives":[string],
+    "scenes": [
+      {
+        "scenes_id":number,
+        "slide_title":string,
+        "narration":string,
+        "diagram_type":string,
+        "duration_seconds" : number
+      }
+    ]
+}
